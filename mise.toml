@@ -1,5 +1,4 @@
 [tools]
-claude = "latest" # [skip ci]
 "npm:markdown-link-check" = "latest"
 "npm:markdownlint-cli" = "latest"
 pinact = "latest" # [skip ci]
