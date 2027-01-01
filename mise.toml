@@ -1,7 +1,6 @@
 [tools]
 "npm:markdown-link-check" = "latest"
 "npm:markdownlint-cli" = "latest"
-pinact = "latest" # [skip ci]
 typos = "latest"
 yamlfmt = "latest"
 
